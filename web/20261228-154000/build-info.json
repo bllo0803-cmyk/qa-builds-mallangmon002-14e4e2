@@ -1,0 +1,13 @@
+{
+  "project": "mallangmon002",
+  "kind": "web",
+  "mode": "release",
+  "buildId": "20261228-154000",
+  "builtAt": "2026-12-28T06:40:05.098Z",
+  "host": "choisgui-MacBookPro",
+  "toolVersion": "1.12.0",
+  "godotVersion": "4.7.2",
+  "sourceFingerprint": "3d902cced9a9",
+  "sourceFiles": 1206,
+  "changedSinceLastBuild": null
+}
